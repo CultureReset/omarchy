@@ -1,11 +1,19 @@
-> **CultureReset fork of [omacom/omarchy](https://github.com/omacom/omarchy).** Beautiful, Modern & Opinionated Linux.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/omacom/omarchy).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[omacom/omarchy](https://github.com/omacom/omarchy)** (default branch `quattro`). Upstream describes itself as: Beautiful, Modern & Opinionated Linux.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `492b883` (2026-10-13). Upstream `quattro` now has 2000 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/omacom/omarchy).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `da1ff37` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
